@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+pydantic
+Pillow # 用於圖像處理 (OpenCV 或其他庫的替代/補充)
+# huggingface-hub # 模擬 Diffusers 相關依賴
